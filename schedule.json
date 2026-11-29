@@ -1,6 +1,6 @@
 {
   "cadence": "random-8-24-hours-v1",
-  "next_base": "2026-11-29T04:36+00:00",
+  "next_base": "2026-11-30T05:53+00:00",
   "published_slots": [
     "2026-10-23T19:50+00:00",
     "2026-10-24T22:12+00:00",
@@ -43,10 +43,10 @@
     "2026-11-25T04:28+00:00",
     "2026-11-26T04:39+00:00",
     "2026-11-27T13:06+00:00",
-    "2026-11-28T11:26+00:00"
+    "2026-11-28T11:26+00:00",
+    "2026-11-29T04:36+00:00"
   ],
   "recent_template_ids": [
-    "publish-return-timetable",
     "victims-deserve-a-deadline",
     "guarantee-fair-restitution-access",
     "victims-need-restitution-answers",
@@ -54,7 +54,8 @@
     "return-money-without-favoritism",
     "fair-claim-process",
     "disclose-victim-return-plan",
+    "return-eligible-funds",
     "publish-asset-account",
-    "return-eligible-funds"
+    "return-our-money"
   ]
 }
