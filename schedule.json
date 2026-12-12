@@ -1,6 +1,6 @@
 {
   "cadence": "random-8-24-hours-v1",
-  "next_base": "2026-12-12T13:47+00:00",
+  "next_base": "2026-12-13T11:18+00:00",
   "published_slots": [
     "2026-10-23T19:50+00:00",
     "2026-10-24T22:12+00:00",
@@ -57,10 +57,10 @@
     "2026-12-08T23:20+00:00",
     "2026-12-09T20:52+00:00",
     "2026-12-10T20:53+00:00",
-    "2026-12-11T22:56+00:00"
+    "2026-12-11T22:56+00:00",
+    "2026-12-12T13:47+00:00"
   ],
   "recent_template_ids": [
-    "return-verified-losses",
     "return-eligible-assets-now",
     "fair-claim-process",
     "publish-asset-accountability",
@@ -68,7 +68,8 @@
     "end-the-delay",
     "disclose-victim-return-plan",
     "publish-return-timetable",
+    "victims-need-restitution-answers",
     "publish-asset-account",
-    "victims-need-restitution-answers"
+    "stop-holding-victim-funds"
   ]
 }
