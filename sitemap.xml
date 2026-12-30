@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://plustoken.org/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://plustoken.org/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://plustoken.org/posts/appeal-001/de/</loc><lastmod>2026-10-21</lastmod></url>
   <url><loc>https://plustoken.org/posts/appeal-001/en/</loc><lastmod>2026-10-21</lastmod></url>
   <url><loc>https://plustoken.org/posts/appeal-001/ja/</loc><lastmod>2026-10-21</lastmod></url>
@@ -406,4 +406,9 @@
   <url><loc>https://plustoken.org/posts/appeal-20261230-0959/ja/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://plustoken.org/posts/appeal-20261230-0959/ko/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://plustoken.org/posts/appeal-20261230-0959/zh/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://plustoken.org/posts/appeal-20261230-2259/de/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://plustoken.org/posts/appeal-20261230-2259/en/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://plustoken.org/posts/appeal-20261230-2259/ja/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://plustoken.org/posts/appeal-20261230-2259/ko/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://plustoken.org/posts/appeal-20261230-2259/zh/</loc><lastmod>2026-12-31</lastmod></url>
 </urlset>
